@@ -1,0 +1,143 @@
+(
+  pips: {},
+  words: {},
+  enums: {
+    "MODESEL": (
+      options: {
+        "1CH": [
+          (
+            frame: 2,
+            bit: 0,
+            invert: true,
+          ),
+          (
+            frame: 3,
+            bit: 0,
+            invert: false,
+          ),
+          (
+            frame: 4,
+            bit: 0,
+            invert: true,
+          ),
+          (
+            frame: 8,
+            bit: 0,
+            invert: false,
+          ),
+        ],
+        "1CH_1CH": [
+          (
+            frame: 2,
+            bit: 0,
+            invert: true,
+          ),
+          (
+            frame: 3,
+            bit: 0,
+            invert: true,
+          ),
+          (
+            frame: 4,
+            bit: 0,
+            invert: false,
+          ),
+          (
+            frame: 8,
+            bit: 0,
+            invert: false,
+          ),
+        ],
+        "2CH": [
+          (
+            frame: 2,
+            bit: 0,
+            invert: false,
+          ),
+          (
+            frame: 3,
+            bit: 0,
+            invert: true,
+          ),
+          (
+            frame: 4,
+            bit: 0,
+            invert: true,
+          ),
+          (
+            frame: 8,
+            bit: 0,
+            invert: false,
+          ),
+        ],
+        "2CH_1CH": [
+          (
+            frame: 2,
+            bit: 0,
+            invert: false,
+          ),
+          (
+            frame: 3,
+            bit: 0,
+            invert: false,
+          ),
+          (
+            frame: 4,
+            bit: 0,
+            invert: true,
+          ),
+          (
+            frame: 8,
+            bit: 0,
+            invert: false,
+          ),
+        ],
+        "4CH": [
+          (
+            frame: 2,
+            bit: 0,
+            invert: false,
+          ),
+          (
+            frame: 3,
+            bit: 0,
+            invert: true,
+          ),
+          (
+            frame: 4,
+            bit: 0,
+            invert: false,
+          ),
+          (
+            frame: 8,
+            bit: 0,
+            invert: false,
+          ),
+        ],
+        "NONE": [
+          (
+            frame: 2,
+            bit: 0,
+            invert: true,
+          ),
+          (
+            frame: 3,
+            bit: 0,
+            invert: true,
+          ),
+          (
+            frame: 4,
+            bit: 0,
+            invert: true,
+          ),
+          (
+            frame: 8,
+            bit: 0,
+            invert: false,
+          ),
+        ],
+      },
+    ),
+  },
+  conns: {},
+)

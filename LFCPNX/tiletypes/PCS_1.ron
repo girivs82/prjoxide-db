@@ -3,6 +3,19 @@
   words: {
   },
   enums: {
+    "MODESEL": (
+      options: {
+        "PCIE": [
+          (
+            frame: 29,
+            bit: 0,
+            invert: false,
+          ),
+        ],
+        "PCS": [
+        ],
+      },
+    ),
     "LANE_USED": (
       options: {
         "DISABLED": [
