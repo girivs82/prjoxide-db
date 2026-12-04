@@ -1,0 +1,118 @@
+{
+ "_comment": "Ports of Radiant's LFCPNX PCIe primitives against this database's pins. Port bit i of a bus is pin <NAME><i>, or <NAME><i + bus_offset>; CH<k>_ stands for lanes 0-3, and a PCSX4 name without it is quad level. pads: dedicated pads, connect them to top-level pins (no fabric routing). open_ok: inputs with no fabric connection, with the value Radiant's PCIe wrapper gives them; leave them open. unmapped_outputs: no wire is known (unused in a PCIe x4 design), so they cannot be routed. port_map: ports whose pin has another name.",
+ "PCIELL": {
+  "bus_offset": {
+   "UCFG_ADDR": 2,
+   "LMMIOFFSET": 2
+  },
+  "unmapped_outputs": []
+ },
+ "PCSX4": {
+  "open_ok": {
+   "CH<k>_AUXCLK": {
+    "ip_value": 0,
+    "netlist_value": 1
+   },
+   "CH<k>_PIPE_L1PMSSEN_LL": {
+    "ip_value": 0
+   },
+   "TX_LALIGN_IN_DOWN": {
+    "ip_value": 0
+   },
+   "TX_LALIGN_IN_UP": {
+    "ip_value": 0
+   }
+  },
+  "pads": {
+   "CH<k>_SDREFRET": "input",
+   "CH<k>_SDREXT": "input",
+   "CH<k>_SDRXN": "input",
+   "CH<k>_SDRXP": "input",
+   "CH<k>_SDTXN": "output",
+   "CH<k>_SDTXP": "output",
+   "SDQ_REFCLKN": "input",
+   "SDQ_REFCLKP": "input"
+  },
+  "bus_offset": {
+   "CH<k>_PIPE_TX_DEEMPH": 2,
+   "CH<k>_PIPE_TX_PRESET_COEF_PCS_RX_DATA": 4,
+   "CH<k>_PIPE_RXEQ_DIR_PCS_RX_FIFO_ST": 4,
+   "CH<k>_PCS_RX_DATA": 74,
+   "CH<k>_PCS_TX_FIFO_ST": 2
+  },
+  "unmapped_outputs": [
+   "CH1_PCLKAUX_SEL_LL",
+   "CH2_PCLKAUX_SEL_LL",
+   "CH<k>_ACJNOUT",
+   "CH<k>_ACJPOUT",
+   "CH<k>_CLKREQO",
+   "CH<k>_PCS_RX_BLK_LOCK",
+   "CH<k>_PCS_RX_DATA",
+   "CH<k>_PCS_RX_HI_BER",
+   "CH<k>_PCS_TX_FIFO_ST",
+   "CH<k>_PIPE_L1X_ENTRY_ACK",
+   "CH<k>_PIPE_LOCAL_FS_PCS_RX_DATA",
+   "CH<k>_PIPE_LOCAL_GET_TX_COEF_VLD",
+   "CH<k>_PIPE_LOCAL_GET_TX_PRESET_COEF",
+   "CH<k>_PIPE_LOCAL_LF_PCS_RX_DATA",
+   "CH<k>_PIPE_PCS_TXCLKOUT",
+   "CH<k>_PIPE_PHY_STATUS",
+   "CH<k>_PIPE_RXEQ_DIR_PCS_RX_DATA",
+   "CH<k>_PIPE_RXEQ_DIR_PCS_RX_FIFO_ST",
+   "CH<k>_PIPE_RXEQ_FOM",
+   "CH<k>_PIPE_RX_CLKREQ",
+   "CH<k>_PIPE_RX_DATAK_PCS_RX_DATA",
+   "CH<k>_PIPE_RX_DATA_EN_PCS_RX_DATA",
+   "CH<k>_PIPE_RX_DATA_PCS_RX_DATA",
+   "CH<k>_PIPE_RX_DATA_VLD_PCS_RX_DATA",
+   "CH<k>_PIPE_RX_EI",
+   "CH<k>_PIPE_RX_START_BLOCK",
+   "CH<k>_PIPE_RX_STATUS_PCS_RX_DATA",
+   "CH<k>_PIPE_RX_SYNC_HDR_PCS_RX_DATA",
+   "CH<k>_PIPE_RX_VLD_PCS_RX_DATA",
+   "CH<k>_PIPE_TX_DATA_EN",
+   "CH<k>_PIPE_TX_PRESET_COEF_PCS_RX_DATA",
+   "CH<k>_PIPE_WIDTH_2G5",
+   "CH<k>_PIPE_WIDTH_5G0",
+   "CH<k>_PIPE_WIDTH_8G0",
+   "CH<k>_RXOUTCLK",
+   "TX_LALIGN_OUT_DOWN",
+   "TX_LALIGN_OUT_UP",
+   "PIPE_PCLKOUT_LL[1]",
+   "PIPE_PCLKOUT_LL[2]"
+  ]
+ },
+ "PCSREFMUX": {
+  "parameters": [],
+  "core": "PCSREFMUX8_CORE",
+  "quad0_prefix": "Q0",
+  "ports": {
+   "DIFFIOCLK0": "input",
+   "DIFFIOCLK1": "input",
+   "PLLCLK0": "input",
+   "PLLCLK1": "input",
+   "CLK": "input",
+   "CLKOUT": "output",
+   "DIFFIOCLKSEL": "input",
+   "CLKSEL": "input [1:0]"
+  },
+  "fixed": {
+   "CLKOUT": "PCSX4 ALTCLKIN"
+  },
+  "unmapped_inputs": [
+   "DIFFIOCLK0",
+   "DIFFIOCLK1",
+   "PLLCLK0",
+   "PLLCLK1"
+  ],
+  "bus_offset": {},
+  "port_map": {
+   "CLK": "Q0CLK",
+   "CLKOUT": "Q0CLKOUT",
+   "DIFFIOCLKSEL": "Q0DIFFIOCLKSEL",
+   "CLKSEL[0]": "Q0CLKSEL0",
+   "CLKSEL[1]": "Q0CLKSEL1"
+  },
+  "unmapped_outputs": []
+ }
+}

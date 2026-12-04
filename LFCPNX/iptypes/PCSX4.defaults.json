@@ -1,0 +1,11 @@
+{
+ "CH0_MODESEL": "PCS",
+ "CH1_MODESEL": "PCS",
+ "CH2_MODESEL": "PCS",
+ "CH2_TX_FIFO_AE": "4'h4",
+ "CH2_TX_FIFO_AF": "4'hC",
+ "CH3_MODESEL": "PCS",
+ "CH3_TX_FIFO_AE": "4'h4",
+ "CH3_TX_FIFO_AF": "4'hC",
+ "PIPE_LN2LK": "X4"
+}
