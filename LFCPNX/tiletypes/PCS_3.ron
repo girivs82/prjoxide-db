@@ -3,6 +3,19 @@
   words: {
   },
   enums: {
+    "PMACLKIN_USED": (
+      options: {
+        "DISABLED": [
+          (
+            frame: 20,
+            bit: 0,
+            invert: false,
+          ),
+        ],
+        "ENABLED": [
+        ],
+      },
+    ),
     "LANE_EN": (
       options: {
         "DISABLED": [
@@ -50,5 +63,826 @@
       },
     ),
   },
-  conns: {},
+  conns: {
+    "JACTACMD_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTC1",
+      ),
+    ],
+    "JACTDR11_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTC3",
+      ),
+    ],
+    "JACTEN_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTC6",
+      ),
+    ],
+    "JACTHIGHZ_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTD0",
+      ),
+    ],
+    "JCCCLK_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCLK1",
+      ),
+    ],
+    "JCLKREQI_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTB0",
+      ),
+    ],
+    "JLMMICLK_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCLK1",
+      ),
+    ],
+    "JLMMIOFFSET0_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTB6",
+      ),
+    ],
+    "JLMMIOFFSET1_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTC0",
+      ),
+    ],
+    "JLMMIOFFSET2_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTC2",
+      ),
+    ],
+    "JLMMIOFFSET3_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTC4",
+      ),
+    ],
+    "JLMMIOFFSET4_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTC6",
+      ),
+    ],
+    "JLMMIOFFSET5_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTD0",
+      ),
+    ],
+    "JLMMIOFFSET6_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTD2",
+      ),
+    ],
+    "JLMMIOFFSET7_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTD4",
+      ),
+    ],
+    "JLMMIOFFSET8_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTD6",
+      ),
+    ],
+    "JLMMIREQUEST_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTB2",
+      ),
+    ],
+    "JLMMIRESETN_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JLSR0",
+      ),
+    ],
+    "JLMMIWDATA0_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTA1",
+      ),
+    ],
+    "JLMMIWDATA1_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTA3",
+      ),
+    ],
+    "JLMMIWDATA2_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTA5",
+      ),
+    ],
+    "JLMMIWDATA3_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTA7",
+      ),
+    ],
+    "JLMMIWDATA4_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTB1",
+      ),
+    ],
+    "JLMMIWDATA5_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTB3",
+      ),
+    ],
+    "JLMMIWDATA6_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTB5",
+      ),
+    ],
+    "JLMMIWDATA7_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTB7",
+      ),
+    ],
+    "JLMMIWR_RDN_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTB4",
+      ),
+    ],
+    "JMPCS_RX_URSTN_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JLSR1",
+      ),
+    ],
+    "JMPCS_TX_URSTN_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JLSR0",
+      ),
+    ],
+    "JPERSTN_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JLSR1",
+      ),
+    ],
+    "JPIPE_BLKALGNCTRL_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTA2",
+      ),
+    ],
+    "JPIPE_INVALID_REQUEST_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTA6",
+      ),
+    ],
+    "JPIPE_L1PMSSEN_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTA7",
+      ),
+    ],
+    "JPIPE_L1X_ENTRY_REQ_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTB1",
+      ),
+    ],
+    "JPIPE_LOCAL_GET_PRESET_COEF_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTD0",
+      ),
+    ],
+    "JPIPE_POWER_DOWN0_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTD2",
+      ),
+    ],
+    "JPIPE_POWER_DOWN1_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTD4",
+      ),
+    ],
+    "JPIPE_PRESET_INDX_PCS_TX_DATA0_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTB4",
+      ),
+    ],
+    "JPIPE_PRESET_INDX_PCS_TX_DATA1_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTB6",
+      ),
+    ],
+    "JPIPE_PRESET_INDX_PCS_TX_DATA2_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTC0",
+      ),
+    ],
+    "JPIPE_PRESET_INDX_PCS_TX_DATA3_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTC2",
+      ),
+    ],
+    "JPIPE_RATE0_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTD6",
+      ),
+    ],
+    "JPIPE_RATE1_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTA0",
+      ),
+    ],
+    "JPIPE_REMOTE_FS_PCS_TX_DATA0_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTB3",
+      ),
+    ],
+    "JPIPE_REMOTE_FS_PCS_TX_DATA1_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTB5",
+      ),
+    ],
+    "JPIPE_REMOTE_FS_PCS_TX_DATA2_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTB7",
+      ),
+    ],
+    "JPIPE_REMOTE_FS_PCS_TX_DATA3_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTC1",
+      ),
+    ],
+    "JPIPE_REMOTE_FS_PCS_TX_DATA4_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTC3",
+      ),
+    ],
+    "JPIPE_REMOTE_FS_PCS_TX_DATA5_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTC5",
+      ),
+    ],
+    "JPIPE_REMOTE_LF_PCS_TX_DATA0_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTC7",
+      ),
+    ],
+    "JPIPE_REMOTE_LF_PCS_TX_DATA1_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTD1",
+      ),
+    ],
+    "JPIPE_REMOTE_LF_PCS_TX_DATA2_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTD3",
+      ),
+    ],
+    "JPIPE_REMOTE_LF_PCS_TX_DATA3_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTD5",
+      ),
+    ],
+    "JPIPE_REMOTE_LF_PCS_TX_DATA4_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTA0",
+      ),
+    ],
+    "JPIPE_REMOTE_LF_PCS_TX_DATA5_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTA2",
+      ),
+    ],
+    "JPIPE_RXEI_DIS_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTA5",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA0_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTD1",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA10_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTC1",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA11_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTC3",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA12_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTC5",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA13_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTC7",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA14_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTD1",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA15_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTD3",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA16_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTD5",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA17_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTD7",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA1_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTD3",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA2_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTA1",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA3_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTA3",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA4_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTA5",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA5_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTA7",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA6_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTB1",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA7_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTB3",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA8_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTB5",
+      ),
+    ],
+    "JPIPE_RX_DEEMPH_PCS_TX_DATA9_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTB7",
+      ),
+    ],
+    "JPIPE_RX_EQEVAL_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTA4",
+      ),
+    ],
+    "JPIPE_RX_POL_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTC2",
+      ),
+    ],
+    "JPIPE_RX_PRESET_HINT0_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTB4",
+      ),
+    ],
+    "JPIPE_RX_PRESET_HINT1_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTB6",
+      ),
+    ],
+    "JPIPE_RX_PRESET_HINT2_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTC0",
+      ),
+    ],
+    "JPIPE_RX_PRESET_HINTEN_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTB1",
+      ),
+    ],
+    "JPIPE_RX_PRESET_PCS_TX_DATA0_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTA4",
+      ),
+    ],
+    "JPIPE_RX_PRESET_PCS_TX_DATA1_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTA6",
+      ),
+    ],
+    "JPIPE_RX_PRESET_PCS_TX_DATA2_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTB0",
+      ),
+    ],
+    "JPIPE_RX_PRESET_PCS_TX_DATA3_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTB2",
+      ),
+    ],
+    "JPIPE_TXCOMM_DIS_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTC6",
+      ),
+    ],
+    "JPIPE_TXDETECTRX_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTA2",
+      ),
+    ],
+    "JPIPE_TX_CLKREQ_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTC4",
+      ),
+    ],
+    "JPIPE_TX_COMP_PCS_TX_DATA_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTA4",
+      ),
+    ],
+    "JPIPE_TX_DATAK_PCS_TX_DATA0_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTD4",
+      ),
+    ],
+    "JPIPE_TX_DATAK_PCS_TX_DATA1_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTD6",
+      ),
+    ],
+    "JPIPE_TX_DATAK_PCS_TX_DATA2_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTA0",
+      ),
+    ],
+    "JPIPE_TX_DATAK_PCS_TX_DATA3_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTA2",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA0_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTB4",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA10_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTA1",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA11_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTA3",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA12_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTA5",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA13_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTA7",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA14_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTB3",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA15_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTB5",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA16_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTB7",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA17_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTC1",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA18_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTC3",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA19_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E2:JCIBMUXOUTC5",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA1_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTB6",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA20_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTA4",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA21_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTA6",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA22_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTB0",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA23_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTB2",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA24_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTB4",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA25_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTB6",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA26_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTC0",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA27_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTC2",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA28_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTC4",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA29_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTC6",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA2_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTC0",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA30_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTD0",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA31_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTD2",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA3_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTC2",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA4_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTC4",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA5_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTC7",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA6_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTD1",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA7_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTD3",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA8_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTD5",
+      ),
+    ],
+    "JPIPE_TX_DATA_PCS_TX_DATA9_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E1:JCIBMUXOUTD7",
+      ),
+    ],
+    "JPIPE_TX_DATA_VLD_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTD2",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH10_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTA3",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH11_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTA5",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH12_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTA7",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH13_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTB1",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH14_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTB3",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH15_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTB5",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH16_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTB7",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH17_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTC1",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH2_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTC3",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH3_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTC5",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH4_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTC7",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH5_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTD1",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH6_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTD3",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH7_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTD5",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH8_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTD7",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH9_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTA1",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH_PCS_TX_DATA0_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTA3",
+      ),
+    ],
+    "JPIPE_TX_DEEMPH_PCS_TX_DATA1_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1:JCIBMUXOUTB1",
+      ),
+    ],
+    "JPIPE_TX_EI_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E5:JCIBMUXOUTA0",
+      ),
+    ],
+    "JPIPE_TX_MARGIN0_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTB5",
+      ),
+    ],
+    "JPIPE_TX_MARGIN1_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTB7",
+      ),
+    ],
+    "JPIPE_TX_MARGIN2_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTC1",
+      ),
+    ],
+    "JPIPE_TX_START_BLK_PCS_TX_DATA_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTA6",
+      ),
+    ],
+    "JPIPE_TX_SWING_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCIBMUXOUTB3",
+      ),
+    ],
+    "JPIPE_TX_SYNC_HDR_PCS_TX_DATA0_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTB0",
+      ),
+    ],
+    "JPIPE_TX_SYNC_HDR_PCS_TX_DATA1_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCIBMUXOUTB2",
+      ),
+    ],
+    "JPMACLKIN_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E4:JCLK0",
+      ),
+    ],
+    "JRXCLK_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCLK1",
+      ),
+    ],
+    "JTXCLK_PCS_CORE_PCS3": [
+      (
+        from_wire: "S1E3:JCLK0",
+      ),
+    ],
+    "S1:JF1_CIBTEST": [
+      (
+        from_wire: "JLMMIRDATA_VALID_PCS_CORE_PCS3",
+      ),
+    ],
+    "S1:JF3_CIBTEST": [
+      (
+        from_wire: "JLMMIREADY_PCS_CORE_PCS3",
+      ),
+    ],
+    "S1:JF5_CIBTEST": [
+      (
+        from_wire: "JLMMIRDATA0_PCS_CORE_PCS3",
+      ),
+    ],
+    "S1:JF7_CIBTEST": [
+      (
+        from_wire: "JLMMIRDATA1_PCS_CORE_PCS3",
+      ),
+    ],
+    "S1:JQ1_CIBTEST": [
+      (
+        from_wire: "JLMMIRDATA2_PCS_CORE_PCS3",
+      ),
+    ],
+    "S1:JQ3_CIBTEST": [
+      (
+        from_wire: "JLMMIRDATA3_PCS_CORE_PCS3",
+      ),
+    ],
+    "S1:JQ5_CIBTEST": [
+      (
+        from_wire: "JLMMIRDATA4_PCS_CORE_PCS3",
+      ),
+    ],
+    "S1:JQ7_CIBTEST": [
+      (
+        from_wire: "JLMMIRDATA5_PCS_CORE_PCS3",
+      ),
+    ],
+    "S1E1:JF1_CIBTEST": [
+      (
+        from_wire: "JLMMIRDATA6_PCS_CORE_PCS3",
+      ),
+    ],
+    "S1E1:JF3_CIBTEST": [
+      (
+        from_wire: "JLMMIRDATA7_PCS_CORE_PCS3",
+      ),
+    ],
+  },
 )
